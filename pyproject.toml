@@ -1,0 +1,14 @@
+[project]
+name = "estate-planning"
+version = "0.1.0"
+description = "Estate-planning intake + checklist generator. Per-state document list (will, healthcare directive, POA), beneficiary mapper, executor packet."
+requires-python = ">=3.11"
+dependencies = ["click>=8.1.0", "pydantic>=2.9.0", "pyyaml>=6.0.0"]
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+[project.scripts]
+estate = "src.cli:cli"
